@@ -7,7 +7,7 @@
 # Prices: Opel = live table on term 138 (50=480, 62=499, 66=559, 72=559, 60ss=749, 70ss=800, 80ss=999).
 #         Ford has no table (term 127) -> house standard: 55=480, 62=499, 66=559 (as Opel), 70ss=749 (summary block). Owner to confirm.
 # API spells "מונדאו" (not "מונדיאו"); slug/H1 follow the API, body mentions both spellings.
-# Rules: no "כולל שבת" in Title/Meta; unique non-templated titles; home anchor "מצבר עד הבית" + regions + "המחיר סופי" + "מעל 110 ביקורות".
+# Rules: no "כולל שבת" in Title/Meta; unique non-templated titles; home anchor "מצבר עד הבית" + regions + "המחיר סופי" + rating without review count (owner rule 11/12).
 import json, os
 
 OUT = os.path.join(os.path.dirname(__file__), "..", "models")
@@ -256,7 +256,7 @@ def build(m):
 <ul style="line-height:1.9;">
 <li><strong>הגעה מהירה עד הבית</strong> תוך כשעה בממוצע, לכל אזור.</li>
 <li><strong>זמינות 24/7</strong> כולל שבתות וחגים.</li>
-<li><strong>דירוג 4.9 מתוך 5</strong> על בסיס מעל 110 ביקורות לקוחות.</li>
+<li><strong>דירוג 4.9 מתוך 5</strong> בביקורות הלקוחות בגוגל.</li>
 <li><strong>אחריות מלאה</strong> של 12 עד 24 חודשים על המצבר.</li>
 <li><strong>בדיקת מערכת טעינה והתנעה חינם</strong> בכל קריאה.</li>
 <li><strong>מצברים מהמותגים המובילים</strong> כמו ורטה, בוש, שנף ווולקן, {brand_line}</li>

@@ -7,7 +7,7 @@
 #   Audi:     A3 1996-2012 = 72 / 2013-2024 = 70 ss; A4 1996-2012 = 72 / 2013-2024 = 70 ss (some in trunk);
 #             Q3 2011-2012 = 72 / 2013-2024 = 70 ss; Q5 2008-2012 = 72 (some in trunk) / 2013-2024 = 70 ss.
 # Prices: neither manufacturer page has a table. House standard (owner to confirm): 72=559, 80=699, 100=849, 70ss=749, 80ss AGM=999 (as Opel table), 95ss AGM=1,100.
-# Rules: no "כולל שבת" in Title/Meta; unique titles; anchors home/center/sharon; "המחיר סופי"; "מעל 110 ביקורות"; warranty never promised "at home";
+# Rules: no "כולל שבת" in Title/Meta; unique titles; anchors home/center/sharon; "המחיר סופי"; rating only, NEVER a review count (owner rule 11/12); warranty never promised "at home";
 #        NEVER mention battery coding/registration (BEM/BMS): the technician does not do it (owner, 8/11), and do not say that he does not either.
 import json, os
 
@@ -261,7 +261,7 @@ def build(m):
 <ul style="line-height:1.9;">
 <li><strong>הגעה מהירה עד הבית</strong> תוך כשעה בממוצע, לכל אזור.</li>
 <li><strong>זמינות 24/7</strong> כולל שבתות וחגים.</li>
-<li><strong>דירוג 4.9 מתוך 5</strong> על בסיס מעל 110 ביקורות לקוחות.</li>
+<li><strong>דירוג 4.9 מתוך 5</strong> בביקורות הלקוחות בגוגל.</li>
 <li><strong>אחריות מלאה</strong> של 12 עד 24 חודשים על המצבר.</li>
 <li><strong>בדיקת מערכת טעינה והתנעה חינם</strong> בכל קריאה.</li>
 <li><strong>מצברים מהמותגים המובילים</strong> כמו ורטה, בוש, שנף ווולקן, {brand_line}</li>
